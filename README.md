@@ -1,5 +1,5 @@
 # Portfolio Website Template
-### Live Site:
+### Live Site: https://geraldandrews.github.io/Portfolio-Website-Template/
 
 ### Project Description: Personal
 ### Programs Used: HTML, CSS,  and JavaScript
